@@ -1,0 +1,62 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    padding-top: 70px;
+}
+
+/* Hero Section */
+.hero-section {
+    background: #ffc83d;
+    padding: 80px 0;
+    border-bottom-left-radius: 80px;
+    border-bottom-right-radius: 80px;
+}
+
+.hero-section h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+
+.hero-section h1 span {
+    color: #000;
+}
+
+.hero-img {
+    max-width: 320px;
+}
+
+/* Project Cards */
+.project-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Contact Section */
+.contact-section {
+    background: #fff8e1;
+    padding: 60px 0;
+    border-top-left-radius: 80px;
+    border-top-right-radius: 80px;
+}
+
+.contact-form {
+    max-width: 400px;
+}
+
+/* Social Icons */
+.social-icons i {
+    font-size: 24px;
+    margin: 0 10px;
+    cursor: pointer;
+}
